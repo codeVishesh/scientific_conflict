@@ -1,0 +1,28 @@
+ABSTRACT
+Attention mechanisms have seen wide adop-
+tion in neural NLP models.
+In addition to
+improving predictive performance, these are
+often touted as affording transparency: mod-
+els equipped with attention provide a distribu-
+tion over attended-to input units, and this is
+often presented (at least implicitly) as com-
+municating the relative importance of inputs.
+However, it is unclear what relationship ex-
+ists between attention weights and model out-
+puts. In this work we perform extensive exper-
+iments across a variety of NLP tasks that aim
+to assess the degree to which attention weights
+provide meaningful “explanations" for predic-
+tions. We ﬁnd that they largely do not. For
+example, learned attention weights are fre-
+quently uncorrelated with gradient-based mea-
+sures of feature importance, and one can iden-
+tify very different attention distributions that
+nonetheless yield equivalent predictions. Our
+ﬁndings show that standard attention mod-
+ules do not provide meaningful explanations
+and should not be treated as though they do.
+Code to reproduce all experiments is avail-
+able at https://github.com/successar/
+AttentionExplanation.

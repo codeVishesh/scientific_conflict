@@ -1,0 +1,24 @@
+{
+  "pair_id": "jain-wallace-2019-pair1",
+  "strategy": "comparative",
+  "conflicting_claim": "Attention mechanisms do not provide meaningful explanations for model predictions.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A argues that attention weights are not meaningful explanations, while Paper B challenges this by proposing alternative tests for explainability.",
+  "paper_a_claim": "Attention mechanisms do not provide meaningful explanations for model predictions.",
+  "paper_b_claim": "Attention mechanisms can be used as explanations in RNN models.",
+  "supporting_evidence_a": "Paper A provides extensive experiments across various NLP tasks showing that attention weights are often uncorrelated with feature importance and can yield equivalent predictions with different attention distributions.",
+  "supporting_evidence_b": "Paper B proposes four alternative tests to determine when/whether attention can be used as an explanation, indicating that attention mechanisms can be useful for explainability.",
+  "uncertainties": [
+    "Paper A does not provide specific examples of attention weights being uncorrelated with feature importance.",
+    "Paper B does not provide empirical evidence to support its alternative tests.",
+    "The scope of Paper B's tests is limited to RNN models, which may not cover all NLP tasks."
+  ],
+  "run_metadata": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "timestamp_utc": "2026-12-07T00:04:53.929864+00:00",
+    "input_mode": "abstract_only",
+    "prompt_version": "1.0",
+    "input_text_sha256": "7e46f45ead958815c724d82091b311a38d751318a530281c97aad3e98599a04b"
+  }
+}

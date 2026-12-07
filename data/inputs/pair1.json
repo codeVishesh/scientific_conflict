@@ -1,0 +1,27 @@
+{
+  "pair_id": "jain-wallace-2019-pair1",
+  "domain": "computer science / NLP",
+  "research_question": "Can attention weights provide meaningful explanations of neural network predictions?",
+  "paper_a": {
+    "title": "Attention is not Explanation",
+    "authors": "Sarthak Jain and Byron C. Wallace",
+    "year": 2019,
+    "doi_or_url": "https://aclanthology.org/N19-1357/",
+    "pdf_path": "Papers/Paper 1.pdf"
+  },
+  "paper_b": {
+    "title": "Attention is not not Explanation",
+    "authors": "Sarah Wiegreffe and Yuval Pinter",
+    "year": 2019,
+    "doi_or_url": "https://aclanthology.org/D19-1002/",
+    "pdf_path": "Papers/Paper 2.pdf"
+  },
+  "gold_label": {
+    "conflicting_claim": "Jain and Wallace argue attention distributions may fail to provide reliable explanations under several tests; Wiegreffe and Pinter argue the conclusion depends on the definition of explanation, model and evaluation criteria.",
+    "conflict_type": "methodological_disagreement",
+    "evidence_a": "Abstract (PDF p. 1): the authors report that learned attention is frequently uncorrelated with gradient-based feature-importance measures and that substantially different attention distributions can yield equivalent predictions.",
+    "evidence_b": "Abstract (PDF p. 1): the authors propose four alternative tests (uniform baseline, variance calibration, pretrained-model diagnostics, and adversarial training) and argue that the conclusion depends on the definition of explanation and the whole model. They state prior work does not disprove attention's usefulness for explainability.",
+    "explanation": "The papers disagree about how attention should be evaluated as an explanation. The later response challenges the generality of the critique and emphasizes definitions and evaluation design; it does not simply establish the opposite universal claim.",
+    "review_status": "manually_reviewed"
+  }
+}

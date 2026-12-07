@@ -1,0 +1,24 @@
+{
+  "pair_id": "kaplan-hoffmann-pair2",
+  "strategy": "zero_shot",
+  "conflicting_claim": "Paper A suggests that larger models are significantly more sample-efficient, while Paper B finds that for compute-optimal training, the model size and the number of training tokens should be scaled equally.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A focuses on empirical scaling laws for language model performance, while Paper B conducts a specific experiment with a large number of models to find the optimal allocation of compute budget.",
+  "paper_a_claim": "Larger models are significantly more sample-efficient, such that optimally compute-efficient training involves training very large models on a modest amount of data.",
+  "paper_b_claim": "For compute-optimal training, the model size and the number of training tokens should be scaled equally, with a doubling of model size requiring a doubling of training tokens.",
+  "supporting_evidence_a": "We study empirical scaling laws for language model performance on the cross-entropy loss. Larger models are signiﬁcantly more sample-eﬃcient.",
+  "supporting_evidence_b": "We ﬁnd that current large language models are signiﬁcantly under-trained, a consequence of the recent focus on scaling language models whilst keeping the amount of training data constant. For compute-optimal training, the model size and the number of training tokens should be scaled equally.",
+  "uncertainties": [
+    "The scope of Paper A is broader, focusing on empirical laws, while Paper B is more specific in its investigation.",
+    "Paper A does not provide a detailed explanation of how the compute budget is allocated, while Paper B provides a specific allocation strategy.",
+    "Paper A does not mention the impact of the number of training tokens on compute efficiency, which is a key finding in Paper B."
+  ],
+  "run_metadata": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "timestamp_utc": "2026-12-07T00:05:06.125892+00:00",
+    "input_mode": "abstract_only",
+    "prompt_version": "1.0",
+    "input_text_sha256": "63f4c9b71d3c97fe994aecbd9321b3a30f43898563acf2b880a1654e7c6d66eb"
+  }
+}

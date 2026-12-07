@@ -1,0 +1,27 @@
+{
+  "pair_id": "dropout-bn-pair3",
+  "domain": "computer science / machine learning",
+  "research_question": "How effective is dropout as regularization, and what happens when dropout is combined with batch normalization?",
+  "paper_a": {
+    "title": "Dropout: A Simple Way to Prevent Neural Networks from Overfitting",
+    "authors": "Nitish Srivastava et al.",
+    "year": 2014,
+    "doi_or_url": "https://jmlr.org/papers/v15/srivastava14a.html",
+    "pdf_path": "Papers/Paper 5.pdf"
+  },
+  "paper_b": {
+    "title": "Understanding the Disharmony Between Dropout and Batch Normalization by Variance Shift",
+    "authors": "Xiang Li, Shuo Chen, Xiaolin Hu, and Jian Yang",
+    "year": 2019,
+    "doi_or_url": "https://openaccess.thecvf.com/content_CVPR_2019/html/Li_Understanding_the_Disharmony_Between_Dropout_and_Batch_Normalization_by_Variance_Shift_CVPR_2019_paper.html",
+    "pdf_path": "Papers/Paper 6.pdf"
+  },
+  "gold_label": {
+    "conflicting_claim": "Srivastava et al. establish dropout as a useful regularizer in studied settings; Li et al. identify a variance-shift issue for some configurations combining dropout with batch normalization.",
+    "conflict_type": "definition_scope_mismatch",
+    "evidence_a": "Abstract (PDF p. 1): the authors describe dropout as randomly removing units during training and report reduced overfitting and improved results across vision, speech, document classification, and computational biology tasks.",
+    "evidence_b": "Abstract (PDF p. 1): the authors attribute worse performance when dropout is applied before batch normalization to a train/test variance shift, report tests on DenseNet, ResNet, ResNeXt, and Wide ResNet, and explore ways to avoid that interaction.",
+    "explanation": "These studies address related but distinct claims. Evidence that one combination can be problematic within a particular setup does not establish that dropout itself is generally ineffective.",
+    "review_status": "manually_reviewed"
+  }
+}

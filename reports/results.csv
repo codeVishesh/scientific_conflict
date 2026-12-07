@@ -1,0 +1,10 @@
+Pair,Strategy,Predicted Type,Gold Type,Type Correct,Claim Correct,Explanation Score,Review Basis
+pair1,zero_shot,methodological_disagreement,methodological_disagreement,True,Yes,4,AI-assisted provisional; human confirmation needed
+pair1,few_shot,contradictory_results,methodological_disagreement,False,Partial,3,AI-assisted provisional; human confirmation needed
+pair1,comparative,methodological_disagreement,methodological_disagreement,True,Partial,3,AI-assisted provisional; human confirmation needed
+pair2,zero_shot,methodological_disagreement,outdated_information,False,Partial,3,AI-assisted provisional; human confirmation needed
+pair2,few_shot,definition_scope_mismatch,outdated_information,False,No,2,AI-assisted provisional; human confirmation needed
+pair2,comparative,effect_size_disagreement,outdated_information,False,Partial,3,AI-assisted provisional; human confirmation needed
+pair3,zero_shot,methodological_disagreement,definition_scope_mismatch,False,Yes,4,AI-assisted provisional; human confirmation needed
+pair3,few_shot,contradictory_results,definition_scope_mismatch,False,Partial,3,AI-assisted provisional; human confirmation needed
+pair3,comparative,effect_size_disagreement,definition_scope_mismatch,False,Yes,4,AI-assisted provisional; human confirmation needed

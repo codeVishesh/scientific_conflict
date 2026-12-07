@@ -1,0 +1,24 @@
+{
+  "pair_id": "kaplan-hoffmann-pair2",
+  "strategy": "comparative",
+  "conflicting_claim": "Both papers discuss the allocation of model parameters and training tokens under a fixed compute budget, but they have different conclusions.",
+  "conflict_type": "effect_size_disagreement",
+  "explanation": "Paper A suggests that larger models are significantly more sample-efficient, while Paper B finds that for compute-optimal training, the model size and the number of training tokens should be scaled equally.",
+  "paper_a_claim": "Larger models are significantly more sample-efficient.",
+  "paper_b_claim": "For compute-optimal training, the model size and the number of training tokens should be scaled equally.",
+  "supporting_evidence_a": "Larger models are signiﬁcantly more sample-eﬁcient, such that optimally compute-eﬁcient training involves training very large models on a relatively modest amount of data and stopping significantly before convergence.",
+  "supporting_evidence_b": "For every doubling of model size the number of training tokens should also be doubled.",
+  "uncertainties": [
+    "Paper A does not provide specific numbers for the sample-efficiency of larger models.",
+    "Paper B does not provide specific numbers for the compute-efficiency of the model size and training tokens scaling.",
+    "Both papers do not discuss the impact of other architectural details such as network width or depth."
+  ],
+  "run_metadata": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "timestamp_utc": "2026-12-07T00:05:59.109613+00:00",
+    "input_mode": "abstract_only",
+    "prompt_version": "1.0",
+    "input_text_sha256": "63f4c9b71d3c97fe994aecbd9321b3a30f43898563acf2b880a1654e7c6d66eb"
+  }
+}

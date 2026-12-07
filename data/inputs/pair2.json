@@ -1,0 +1,27 @@
+{
+  "pair_id": "kaplan-hoffmann-pair2",
+  "domain": "computer science / language modeling",
+  "research_question": "How should model parameters and training tokens be allocated under a fixed compute budget?",
+  "paper_a": {
+    "title": "Scaling Laws for Neural Language Models",
+    "authors": "Jared Kaplan et al.",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/abs/2001.08361",
+    "pdf_path": "Papers/Paper 3.pdf"
+  },
+  "paper_b": {
+    "title": "Training Compute-Optimal Large Language Models",
+    "authors": "Jordan Hoffmann et al.",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2203.15556",
+    "pdf_path": "Papers/Paper 4.pdf"
+  },
+  "gold_label": {
+    "conflicting_claim": "Kaplan et al. recommend allocating compute toward larger models under their scaling analysis; Hoffmann et al. find many models are undertrained and recommend balancing model size with substantially more training data.",
+    "conflict_type": "outdated_information",
+    "evidence_a": "Abstract (PDF p. 1): the authors report that larger models are more sample-efficient and that their compute-efficient allocation trains very large models on relatively modest data, stopping before convergence.",
+    "evidence_b": "Abstract (PDF p. 1): the authors report that many large models are undertrained and recommend scaling training tokens and model size equally; their 70B Chinchilla model, trained with four times more data than Gopher under the same compute budget, outperforms Gopher on reported evaluations.",
+    "explanation": "The later work revises compute-optimal training recommendations under its study setup. It should be treated as an update with differences in assumptions and objectives, rather than a blanket refutation of all earlier scaling results.",
+    "review_status": "manually_reviewed"
+  }
+}

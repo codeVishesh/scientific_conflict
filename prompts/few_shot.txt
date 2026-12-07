@@ -1,0 +1,3 @@
+Illustrative synthetic example (not an evaluation paper pair): Paper X studies a material under dry laboratory conditions and reports high strength. Paper Y studies the same material after prolonged exposure to water and reports lower strength. The sound comparison is a scope and condition difference; these results alone do not directly contradict each other. Do not treat this synthetic example as evidence about the supplied papers.
+
+Now compare the supplied papers using their shared research question. Use only supplied text; avoid unsupported conclusions. Return the required JSON fields and list uncertainties.

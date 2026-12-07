@@ -1,0 +1,1 @@
+Compare the two papers with respect to the shared research question. Use only the supplied text. Identify a substantive disagreement if one exists, and distinguish disagreement from different scope, methods, or later updates. Do not infer evidence that is not present. Return the required JSON fields. If evidence is insufficient, state that in uncertainties.

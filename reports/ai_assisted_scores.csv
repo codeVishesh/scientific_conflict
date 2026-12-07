@@ -1,0 +1,10 @@
+Pair,Strategy,Claim Correct (AI review),Explanation Score (AI review 1-5),Rationale
+pair1,zero_shot,Yes,4,"Accurately presents both papers' positions; misses some definition and evaluation nuance."
+pair1,few_shot,Partial,3,"Identifies the central debate and evidence, but labels it a direct contradiction and overstates Paper B's conclusion."
+pair1,comparative,Partial,3,"Recognizes alternative tests, but its conflicting claim is one-sided and does not preserve the definition-dependent conclusion."
+pair2,zero_shot,Partial,3,"Both paper claims are broadly accurate, but it misses that Paper B revises the earlier compute allocation recommendation."
+pair2,few_shot,No,2,"Incorrectly says Paper A also recommends equal scaling of tokens and model size; it misses the central change in recommendation."
+pair2,comparative,Partial,3,"Explains the two recommendations reasonably, but the stated conflicting claim is vague and the type label is poorly matched."
+pair3,zero_shot,Yes,4,"Clearly distinguishes dropout's regularization results from the dropout-before-BN interaction; could state the scope more precisely."
+pair3,few_shot,Partial,3,"Notes that the problem concerns combining the methods, but frames the result as a direct contradiction and omits the scope distinction."
+pair3,comparative,Yes,4,"Accurately describes the interaction and its context; the explanation is sound though brief."
